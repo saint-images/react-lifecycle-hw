@@ -1,0 +1,115 @@
+.clock {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+
+.clock__title {
+  margin: 0;
+  color: crimson;
+  font-family: "Comic Sans MS", sans-serif;
+}
+
+.clock__close {
+  cursor: pointer;
+  position: absolute;
+  top: 5px;
+  right: 5px;
+}
+
+.clock__close::after {
+  color: crimson;
+  content: "✖";
+}
+
+.clock__body {
+  position: relative;
+  width: 274px;
+  height: 291px;
+  background-image: url("./clock.png");
+}
+
+.clock__face {
+  position: absolute;
+  top: 56px;
+  left: 38px;
+  width: 200px;
+  height: 200px;
+}
+
+.clock__hand {
+  position: absolute;
+  width: 0;
+  background-color: #101010;
+  transform-origin: top;
+}
+
+.clock__hour-hand {
+  top: 95px;
+  left: 95px;
+  height: 60px;
+  border: 4px solid #101010;
+  border-radius: 4px;
+}
+
+.clock__minute-hand {
+  top: 97px;
+  left: 97px;
+  height: 75px;
+  border: 2px solid #101010;
+  border-radius: 2px;
+}
+
+.clock__second-hand {
+  top: 98px;
+  left: 98px;
+  height: 75px;
+  border: 1px solid #101010;
+  border-radius: 1px;
+}
+
+.clock__pin {
+  position: absolute;
+  top: 90px;
+  left: 91px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: #101010;
+}
+
+.add-form {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+}
+
+.add-form input,
+.add-form button {
+  font-family: "Comic Sans MS", sans-serif;
+  border: 2px solid crimson;
+  border-radius: 8px;
+  padding: 4px;
+  background-color: #FFFFFF;
+  color: crimson;
+  font-size: 16px;
+}
+
+.app {
+  max-width: 854px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+}
+
+.clocks {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+}
